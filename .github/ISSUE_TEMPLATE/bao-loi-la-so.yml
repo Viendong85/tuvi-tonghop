@@ -1,0 +1,36 @@
+name: Báo lá số an sai / Chart error
+description: Một sao, cung hoặc vận hạn khác với lá số đối chiếu. / A star, palace or transit differs from a reference chart.
+title: "[Lá số] "
+labels: ["la-so"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Vui lòng dùng ngày giờ sinh giả định hoặc đã được người đó đồng ý chia sẻ. Không ghi họ tên thật.
+        Please use a made-up birth date or one you may share. Do not include real names.
+  - type: input
+    id: ngay-sinh
+    attributes:
+      label: Ngày giờ sinh / Birth date and time
+      placeholder: "15/01/1990 08:00, dương lịch, nam"
+    validations:
+      required: true
+  - type: dropdown
+    id: truong-phai
+    attributes:
+      label: Trường phái an sao / School
+      options: ["Mặc định", "Thiên Lương", "Tử Vi Đẩu Số Toàn Thư"]
+    validations:
+      required: true
+  - type: textarea
+    id: sai-khac
+    attributes:
+      label: Chỗ khác nhau / What differs
+      placeholder: "Cung Mệnh: app ghi Thiên Mã, lá số đối chiếu không có…"
+    validations:
+      required: true
+  - type: input
+    id: nguon
+    attributes:
+      label: Lá số đối chiếu lấy từ đâu / Reference source
+      placeholder: "Trang web, sách hoặc thầy lập"

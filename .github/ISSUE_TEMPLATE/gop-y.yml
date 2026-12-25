@@ -1,0 +1,15 @@
+name: Góp ý, đề xuất tính năng / Feedback or idea
+description: Ý kiến về luận giải, giao diện, giọng đọc hoặc tính năng mới. / Ideas about readings, design, voice or new features.
+title: "[Góp ý] "
+labels: ["gop-y"]
+body:
+  - type: textarea
+    id: noi-dung
+    attributes:
+      label: Nội dung / Your feedback
+    validations:
+      required: true
+  - type: textarea
+    id: ly-do
+    attributes:
+      label: Vì sao điều này hữu ích? / Why would it help?
